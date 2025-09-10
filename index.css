@@ -1,0 +1,9 @@
+body {
+    color: rgb(14, 13, 13);
+    background-color: rgb(252, 249, 249);
+}
+
+ul{
+    display: flex;
+    justify-content: space-between;
+}
